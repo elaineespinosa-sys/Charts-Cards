@@ -1,0 +1,6 @@
+{
+  "name": "Charts & Cards",
+  "description": "An interactive, elegant educational application to learn the deep meanings of Tarot cards, Astrology houses, and Zodiac signs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
